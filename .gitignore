@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js / Web
+web/.next/
+web/out/
+web/next-env.d.ts
+
+# Foundry / Smart Contracts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# TypeScript / Extension builds
+packages/*/dist/
+extension/dist/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Internal build prompts & OS artifacts
+.build-prompt-*.md
+.DS_Store
+Thumbs.db
+*.log
