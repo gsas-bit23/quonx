@@ -1,6 +1,6 @@
-# QuantumShield Technical Specification
+# Quonx Technical Specification
 
-This document specifies the smart contract architecture, FIPS-204 ML-DSA-65 precompile ABI encoding, domain separation typehashes, Manifest V3 extension security model, and X Layer deployment runbook for QuantumShield.
+This document specifies the smart contract architecture, FIPS-204 ML-DSA-65 precompile ABI encoding, domain separation typehashes, Manifest V3 extension security model, and X Layer deployment runbook for Quonx.
 
 ---
 

@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { href: "/docs", label: "Docs" },
 ] as const;
 
-const GITHUB_URL = "https://github.com/gsas-bit23/quantumshield";
+const GITHUB_URL = "https://github.com/gsas-bit23/quonx";
 
 function GitHubIcon() {
   return (

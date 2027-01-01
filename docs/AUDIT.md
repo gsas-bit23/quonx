@@ -1,6 +1,6 @@
-# QuantumShield Security Audit Report
+# Quonx Security Audit Report
 
-**Project:** QuantumShield — Post-Quantum Guardian Smart Account, Risk Engine & MV3 Extension for X Layer
+**Project:** Quonx — Post-Quantum Guardian Smart Account, Risk Engine & MV3 Extension for X Layer
 **Target Network:** X Layer Mainnet (`chainId: 196`) & X Layer Testnet (`chainId: 1952`)
 **Native PQC Precompile:** ML-DSA-65 (`0x786C617965720000000000000000000000000100`, FIPS-204: 1952-byte pk, 3309-byte sig)
 **ERC-4337 EntryPoint:** v0.7 (`0x0000000071727De22E5E9d8BAf0edAc6f37da032`)

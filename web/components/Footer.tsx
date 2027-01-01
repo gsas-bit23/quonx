@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
 
-const GITHUB_URL = "https://github.com/gsas-bit23/quantumshield";
+const GITHUB_URL = "https://github.com/gsas-bit23/quonx";
 
 export function Footer() {
   return (

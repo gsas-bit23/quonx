@@ -5,7 +5,9 @@
 > **See what you sign. Lock risky moves with post-quantum keys.**
 > 100% free & open source for every user. Zero paid user tiers. Zero third-party LLM keys required.
 >
-> *Note: Formerly prototyped as QuantumShield; repository slug remains `gsas-bit23/quantumshield` pending GitHub rename approval. See [`docs/BRAND.md`](docs/BRAND.md) for the full Quonx hardware-grade brand system and SVG kit.*
+> **Live website:** [quonx.vercel.app](https://quonx.vercel.app) · [How it works and simulator](https://quonx.vercel.app/how-it-works) · [Install](https://quonx.vercel.app/install) · [User docs](https://quonx.vercel.app/docs) · [GitHub](https://github.com/gsas-bit23/quonx)
+>
+> *Formerly prototyped as QuantumShield. See [`docs/BRAND.md`](docs/BRAND.md) for the Quonx brand system and SVG kit.*
 
 ---
 
@@ -60,7 +62,7 @@ flowchart LR
 ## Documentation & Brand Kit
 
 - **Brand Identity & Design System:** [`docs/BRAND.md`](docs/BRAND.md) — Quonx naming rationale, Obsidian Carbon + Phosphor Lime (`#C8FF3D`) hardware palette, Lattice Vault emblem SVGs, and social render templates (`docs/brand/`).
-- **Security Audit Report:** [`docs/AUDIT.md`](docs/AUDIT.md) — Full 10-finding internal security audit across Solidity, TypeScript risk engine, and MV3 extension (all remediated & verified).
+- **Security Audit Report:** [`docs/AUDIT.md`](docs/AUDIT.md) — Full 10-finding internal security audit across Solidity, TypeScript risk engine, and MV3 extension (QS-01 to QS-09 remediated; QS-10 documented).
 - **Technical Protocol Specification:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md) — Full encoding specification, signature layouts, and X Layer deployment runbook.
 
 ---
@@ -68,7 +70,7 @@ flowchart LR
 ## Repository Structure
 
 ```text
-quantumshield/                     # Repo slug remains gsas-bit23/quantumshield pending rename approval
+quonx/                             # gsas-bit23/quonx
 ├── contracts/                     # Foundry Solidity 0.8.24 smart contracts & 34 unit/fuzz tests
 │   ├── src/
 │   │   ├── PQGuardAccount.sol       # Hybrid ECDSA + ML-DSA-65 ERC-4337 v0.7 & executeDirect smart account
@@ -85,13 +87,20 @@ quantumshield/                     # Repo slug remains gsas-bit23/quantumshield 
 └── docs/
     ├── BRAND.md                   # Quonx brand identity, color tokens, typography & Lattice Vault spec
     ├── brand/                     # Standalone SVGs (quonx-mark.svg, quonx-wordmark.svg) & OG/X banner assets
-    ├── AUDIT.md                   # Security audit report (10 findings, all remediated & verified)
+    ├── AUDIT.md                   # Security audit report (10 findings; QS-10 documented)
     └── TECHNICAL.md               # Full protocol specification, encodings, & deployment runbook
 ```
 
 ---
 
 ## Quickstart & Running All Test Suites
+
+```bash
+git clone https://github.com/gsas-bit23/quonx.git
+cd quonx
+```
+
+Run each of the following from the repository root.
 
 ### 1. Smart Contracts (Foundry — 34 tests)
 ```bash
@@ -133,6 +142,10 @@ Routes:
 - `/docs` — Plain-English user documentation
 
 ---
+
+## Deployment Status
+
+The website is live at [quonx.vercel.app](https://quonx.vercel.app). The smart contracts have been tested locally and have not yet been deployed to X Layer mainnet or testnet.
 
 ## Security Audit Summary
 

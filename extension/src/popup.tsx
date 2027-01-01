@@ -435,6 +435,10 @@ function PopupApp(): React.ReactElement {
         }}
       >
         Quonx • <strong style={{ color: "#C8FF3D" }}>{state.attestationConfig.mode}</strong> • PBKDF2-210k AES-GCM
+        <div style={{ marginTop: 6, display: "flex", gap: 12 }}>
+          <a href="https://quonx.vercel.app/docs" target="_blank" rel="noreferrer" style={{ color: "#C8FF3D" }}>Docs</a>
+          <a href="https://github.com/gsas-bit23/quonx" target="_blank" rel="noreferrer" style={{ color: "#C8FF3D" }}>GitHub</a>
+        </div>
       </div>
     </div>
   );

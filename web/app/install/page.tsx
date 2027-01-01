@@ -7,14 +7,14 @@ export const metadata: Metadata = {
     "Install the Quonx Manifest V3 browser extension in Chrome, Brave, or Mises Browser and activate your ML-DSA-65 Guardian Key on X Layer.",
 };
 
-const GITHUB_URL = "https://github.com/gsas-bit23/quantumshield";
+const GITHUB_URL = "https://github.com/gsas-bit23/quonx";
 
 const EXTENSION_STEPS = [
   {
     num: "01",
     title: "Clone & Build the Extension",
     body: "Grab the open-source repository and compile the Manifest V3 bundle into extension/dist/.",
-    code: "git clone https://github.com/gsas-bit23/quantumshield.git\ncd quantumshield/packages/risk-engine && pnpm install && pnpm build\ncd ../../extension && pnpm install && pnpm build",
+    code: "git clone https://github.com/gsas-bit23/quonx.git\ncd quonx/packages/risk-engine && pnpm install && pnpm build\ncd ../../extension && pnpm install && pnpm build",
   },
   {
     num: "02",

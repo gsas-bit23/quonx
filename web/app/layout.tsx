@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://quonx.xyz"),
+  metadataBase: new URL("https://quonx.vercel.app"),
   title: "Quonx — Post-Quantum Wallet Guard for X Layer",
   description:
     "See what you sign in plain English and lock risky crypto moves with FIPS-204 ML-DSA-65 post-quantum keys on X Layer (Chain 196). 100% free and open source.",
@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     title: "Quonx — Post-Quantum Wallet Guard for X Layer",
     description:
       "See what you sign. Lock risky moves with post-quantum keys. Verified on X Layer (Chain 196) with native ML-DSA-65 precompile.",
+    url: "https://quonx.vercel.app",
+    siteName: "Quonx",
     type: "website",
     images: [
       {

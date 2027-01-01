@@ -1,6 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Quonx — X Layer Post-Quantum Guardian",
+  "homepage_url": "https://quonx.vercel.app",
   "version": "1.0.0",
   "description": "Plain-English phishing, drainer, and blind-signing firewall backed by FIPS-204 ML-DSA-65 post-quantum guardian protection on X Layer.",
   "permissions": ["storage", "activeTab"],
