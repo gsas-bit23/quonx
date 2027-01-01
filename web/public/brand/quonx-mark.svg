@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="qx-bg-grad" x1="36" y1="24" x2="476" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11141B" />
+      <stop offset="100%" stop-color="#07080A" />
+    </linearGradient>
+    <linearGradient id="qx-volt-grad" x1="96" y1="64" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8FF3D" />
+      <stop offset="100%" stop-color="#7CE81E" />
+    </linearGradient>
+    <linearGradient id="qx-facet-top" x1="120" y1="90" x2="380" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222733" />
+      <stop offset="100%" stop-color="#12151C" />
+    </linearGradient>
+    <linearGradient id="qx-facet-left" x1="92" y1="168" x2="256" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181C24" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+    <linearGradient id="qx-facet-right" x1="256" y1="168" x2="420" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13161D" />
+      <stop offset="100%" stop-color="#07080A" />
+    </linearGradient>
+    <linearGradient id="qx-inner-stroke" x1="156" y1="142" x2="356" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F5F0" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#C8FF3D" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#7CE81E" stop-opacity="0.32" />
+    </linearGradient>
+  </defs>
+
+  <!-- Machined Obsidian Squircle Base -->
+  <rect x="20" y="20" width="472" height="472" rx="112" fill="url(#qx-bg-grad)" stroke="#232833" stroke-width="4" />
+
+  <!-- Subtle Corner Micro-Dot Instrumentation -->
+  <circle cx="72" cy="72" r="3.5" fill="#2A303D" />
+  <circle cx="440" cy="72" r="3.5" fill="#2A303D" />
+  <circle cx="72" cy="440" r="3.5" fill="#2A303D" />
+  <circle cx="440" cy="440" r="3.5" fill="#2A303D" />
+
+  <!-- Outer Precision Isometric Hexagonal Vault Ring -->
+  <polygon
+    points="256,64 422,160 422,352 256,448 90,352 90,160"
+    fill="#0E1014"
+    stroke="url(#qx-volt-grad)"
+    stroke-width="10"
+    stroke-linejoin="round"
+  />
+
+  <!-- Interlocking Isometric Crystal Facets (3-plane Vault Geometry) -->
+  <polygon points="256,82 406,169 256,256 106,169" fill="url(#qx-facet-top)" />
+  <polygon points="106,169 256,256 256,430 106,343" fill="url(#qx-facet-left)" />
+  <polygon points="406,169 406,343 256,430 256,256" fill="url(#qx-facet-right)" />
+
+  <!-- Precision Interlocking Vault Seam Lines -->
+  <path d="M256 82V256M106 169L256 256L406 169M256 256V430" stroke="#F4F5F0" stroke-opacity="0.1" stroke-width="3" />
+
+  <!-- Secondary Chamfered Inner Hex Frame (Dual Co-Signature Ring) -->
+  <polygon
+    points="256,122 372,189 372,323 256,390 140,323 140,189"
+    fill="#090B0E"
+    fill-opacity="0.88"
+    stroke="url(#qx-inner-stroke)"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+
+  <!-- Suspended 3x3 Quantum Module-Lattice Matrix Struts -->
+  <g stroke="#C8FF3D" stroke-opacity="0.45" stroke-width="3.2" stroke-linecap="round">
+    <!-- Horizontal / Isometric rows -->
+    <line x1="196" y1="221" x2="256" y2="186" />
+    <line x1="256" y1="186" x2="316" y2="221" />
+    <line x1="196" y1="291" x2="256" y2="256" />
+    <line x1="256" y1="256" x2="316" y2="291" />
+    <line x1="196" y1="221" x2="256" y2="256" />
+    <line x1="256" y1="256" x2="316" y2="221" />
+    <line x1="196" y1="291" x2="256" y2="326" />
+    <line x1="256" y1="326" x2="316" y2="291" />
+    <!-- Vertical pillars -->
+    <line x1="196" y1="221" x2="196" y2="291" />
+    <line x1="256" y1="186" x2="256" y2="326" />
+    <line x1="316" y1="221" x2="316" y2="291" />
+  </g>
+
+  <!-- Outer Hex-to-Lattice Anchor Ticks -->
+  <g stroke="url(#qx-volt-grad)" stroke-width="4" stroke-linecap="round">
+    <line x1="256" y1="122" x2="256" y2="154" />
+    <line x1="256" y1="358" x2="256" y2="390" />
+    <line x1="140" y1="189" x2="168" y2="205" />
+    <line x1="372" y1="189" x2="344" y2="205" />
+    <line x1="140" y1="323" x2="168" y2="307" />
+    <line x1="372" y1="323" x2="344" y2="307" />
+  </g>
+
+  <!-- Suspended 3x3 Quantum Lattice Nodes (9 vertices) -->
+  <!-- Outer 6 Ring Nodes -->
+  <circle cx="256" cy="186" r="10" fill="#F4F5F0" />
+  <circle cx="316" cy="221" r="9.5" fill="url(#qx-volt-grad)" />
+  <circle cx="316" cy="291" r="9.5" fill="#F4F5F0" />
+  <circle cx="256" cy="326" r="10" fill="url(#qx-volt-grad)" />
+  <circle cx="196" cy="291" r="9.5" fill="url(#qx-volt-grad)" />
+  <circle cx="196" cy="221" r="9.5" fill="#F4F5F0" />
+  <!-- Mid-plane Lattice Nodes -->
+  <circle cx="226" cy="238.5" r="5.5" fill="#C8FF3D" />
+  <circle cx="286" cy="273.5" r="5.5" fill="#C8FF3D" />
+  <!-- Core Suspended Guardian Node -->
+  <circle cx="256" cy="256" r="20" fill="#07080A" stroke="url(#qx-volt-grad)" stroke-width="5" />
+  <circle cx="256" cy="256" r="9" fill="url(#qx-volt-grad)" />
+</svg>

@@ -90,7 +90,7 @@ function constantTimeEquals(a: string, b: string): boolean {
             requestId: req.requestId,
             approved: !lastError && Boolean(bgResponse?.approved),
             reason: lastError
-              ? "QuantumShield background service unavailable; fail-closed."
+              ? "Quonx background service unavailable; fail-closed."
               : bgResponse?.reason,
             assessment: bgResponse?.assessment,
           };

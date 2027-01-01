@@ -528,7 +528,7 @@ export function evaluateScenario(input: SimulatorFormState): SimulatorAssessment
   if (blocked) {
     headline = "Blocked: Legacy blind-hash signing detected";
     plainExplanation =
-      "QuantumShield hard-blocks legacy eth_sign requests by default because attackers can disguise a real wallet drain as a harmless login check.";
+      "Quonx hard-blocks legacy eth_sign requests by default because attackers can disguise a real wallet drain as a harmless login check.";
   } else if (verdict === "DANGER") {
     headline = `Danger: ${decodedAction}`;
     plainExplanation =

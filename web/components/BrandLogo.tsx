@@ -7,12 +7,17 @@ interface BrandLogoProps {
   className?: string;
 }
 
-export function BrandLogo({ size = 32, className = "" }: BrandLogoProps) {
+/**
+ * The Lattice Vault — Quonx's precision-interlocking isometric hexagonal crystal facets
+ * enclosing a suspended 3x3 quantum lattice node matrix (FIPS-204 ML-DSA-65).
+ * Uses explicit hex <linearGradient> fills (100% Mises Browser safe).
+ */
+export function BrandLogo({ size = 34, className = "" }: BrandLogoProps) {
   const uid = useId().replace(/:/g, "");
-  const outerId = `qs-outer-${uid}`;
-  const leftId = `qs-left-${uid}`;
-  const rightId = `qs-right-${uid}`;
-  const coreId = `qs-core-${uid}`;
+  const bgId = `qx-logo-bg-${uid}`;
+  const voltId = `qx-logo-volt-${uid}`;
+  const topFacetId = `qx-logo-top-${uid}`;
+  const leftFacetId = `qx-logo-left-${uid}`;
 
   return (
     <svg
@@ -25,56 +30,82 @@ export function BrandLogo({ size = 32, className = "" }: BrandLogoProps) {
       aria-hidden="true"
     >
       <defs>
-        <linearGradient id={outerId} x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#38BDF8" />
-          <stop offset="52%" stopColor="#6366F1" />
-          <stop offset="100%" stopColor="#10B981" />
+        <linearGradient id={bgId} x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#15181F" />
+          <stop offset="100%" stopColor="#07080A" />
         </linearGradient>
-        <linearGradient id={leftId} x1="12" y1="10" x2="32" y2="54" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#1E293B" />
-          <stop offset="100%" stopColor="#0F172A" />
+        <linearGradient id={voltId} x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#C8FF3D" />
+          <stop offset="100%" stopColor="#7CE81E" />
         </linearGradient>
-        <linearGradient id={rightId} x1="32" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#161D35" />
-          <stop offset="100%" stopColor="#090A0F" />
+        <linearGradient id={topFacetId} x1="16" y1="12" x2="48" y2="32" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#242936" />
+          <stop offset="100%" stopColor="#12151C" />
         </linearGradient>
-        <linearGradient id={coreId} x1="22" y1="18" x2="42" y2="44" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#38BDF8" />
-          <stop offset="100%" stopColor="#10B981" />
+        <linearGradient id={leftFacetId} x1="12" y1="20" x2="32" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#181C24" />
+          <stop offset="100%" stopColor="#0A0C10" />
         </linearGradient>
       </defs>
 
-      <path
-        d="M32 4L56 14V31.6C56 45.4 46.1 55.4 32 60C17.9 55.4 8 45.4 8 31.6V14L32 4Z"
-        fill={`url(#${outerId})`}
-      />
-      <path
-        d="M32 7.5L11.2 16.2V31.6C11.2 43.3 19.7 51.9 32 56.3V7.5Z"
-        fill={`url(#${leftId})`}
-      />
-      <path
-        d="M32 7.5L52.8 16.2V31.6C52.8 43.3 44.3 51.9 32 56.3V7.5Z"
-        fill={`url(#${rightId})`}
-      />
-      <path
-        d="M32 16L44 23V37L32 44L20 37V23L32 16Z"
-        stroke={`url(#${coreId})`}
-        strokeWidth="2.1"
-        fill="rgba(56, 189, 248, 0.08)"
-      />
-      <path
-        d="M32 16V44M20 23L44 37M44 23L20 37"
-        stroke={`url(#${coreId})`}
+      <rect
+        x="2"
+        y="2"
+        width="60"
+        height="60"
+        rx="15"
+        fill={`url(#${bgId})`}
+        stroke="#262B36"
         strokeWidth="1.4"
-        strokeOpacity="0.65"
       />
-      <circle cx="32" cy="30" r="4.2" fill={`url(#${coreId})`} />
-      <circle cx="32" cy="16" r="2.2" fill="#38BDF8" />
-      <circle cx="44" cy="23" r="2.2" fill="#6366F1" />
-      <circle cx="44" cy="37" r="2.2" fill="#10B981" />
-      <circle cx="32" cy="44" r="2.2" fill="#10B981" />
-      <circle cx="20" cy="37" r="2.2" fill="#6366F1" />
-      <circle cx="20" cy="23" r="2.2" fill="#38BDF8" />
+
+      {/* Precision Isometric Hexagonal Vault Shell */}
+      <polygon
+        points="32,8 53,20 53,44 32,56 11,44 11,20"
+        fill="#0E1014"
+        stroke={`url(#${voltId})`}
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      <polygon points="32,10.5 50.5,21.2 32,32 13.5,21.2" fill={`url(#${topFacetId})`} />
+      <polygon points="13.5,21.2 32,32 32,53.5 13.5,42.8" fill={`url(#${leftFacetId})`} />
+      <polygon points="50.5,21.2 50.5,42.8 32,53.5 32,32" fill="#0A0C10" />
+
+      {/* Dual Co-Signature Inner Hex Frame */}
+      <polygon
+        points="32,16 46,24 46,40 32,48 18,40 18,24"
+        fill="#07080A"
+        fillOpacity="0.92"
+        stroke="#C8FF3D"
+        strokeOpacity="0.48"
+        strokeWidth="1.2"
+        strokeLinejoin="round"
+      />
+
+      {/* Suspended 3x3 Quantum Lattice Struts */}
+      <g stroke="#C8FF3D" strokeOpacity="0.55" strokeWidth="1.15" strokeLinecap="round">
+        <line x1="23.5" y1="27" x2="32" y2="22" />
+        <line x1="32" y1="22" x2="40.5" y2="27" />
+        <line x1="23.5" y1="37" x2="32" y2="42" />
+        <line x1="32" y1="42" x2="40.5" y2="37" />
+        <line x1="23.5" y1="27" x2="23.5" y2="37" />
+        <line x1="32" y1="22" x2="32" y2="42" />
+        <line x1="40.5" y1="27" x2="40.5" y2="37" />
+        <line x1="23.5" y1="27" x2="40.5" y2="37" />
+        <line x1="40.5" y1="27" x2="23.5" y2="37" />
+      </g>
+
+      {/* Suspended Lattice Vertices */}
+      <circle cx="32" cy="22" r="2" fill="#F4F5F0" />
+      <circle cx="40.5" cy="27" r="2" fill={`url(#${voltId})`} />
+      <circle cx="40.5" cy="37" r="2" fill="#F4F5F0" />
+      <circle cx="32" cy="42" r="2" fill={`url(#${voltId})`} />
+      <circle cx="23.5" cy="37" r="2" fill={`url(#${voltId})`} />
+      <circle cx="23.5" cy="27" r="2" fill="#F4F5F0" />
+
+      {/* Center Core Guardian Node */}
+      <circle cx="32" cy="32" r="4.1" fill="#07080A" stroke={`url(#${voltId})`} strokeWidth="1.6" />
+      <circle cx="32" cy="32" r="1.7" fill={`url(#${voltId})`} />
     </svg>
   );
 }

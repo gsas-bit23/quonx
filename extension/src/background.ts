@@ -94,7 +94,7 @@ function updateBadge(): void {
   const count = pendingQueue.size;
   if (typeof chrome !== "undefined" && chrome.action) {
     chrome.action.setBadgeText({ text: count > 0 ? String(count) : "" });
-    chrome.action.setBadgeBackgroundColor({ color: count > 0 ? "#ef4444" : "#10b981" });
+    chrome.action.setBadgeBackgroundColor({ color: count > 0 ? "#FF3B5C" : "#C8FF3D" });
   }
 }
 

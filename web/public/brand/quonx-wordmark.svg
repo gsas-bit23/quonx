@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="128" viewBox="0 0 540 128" fill="none">
+  <defs>
+    <linearGradient id="qx-wm-bg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141821" />
+      <stop offset="100%" stop-color="#07080A" />
+    </linearGradient>
+    <linearGradient id="qx-wm-volt" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8FF3D" />
+      <stop offset="100%" stop-color="#7CE81E" />
+    </linearGradient>
+    <linearGradient id="qx-wm-x" x1="472" y1="42" x2="532" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8FF3D" />
+      <stop offset="100%" stop-color="#7CE81E" />
+    </linearGradient>
+    <linearGradient id="qx-wm-facet-top" x1="30" y1="22" x2="98" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222733" />
+      <stop offset="100%" stop-color="#12151C" />
+    </linearGradient>
+    <linearGradient id="qx-wm-facet-left" x1="22" y1="42" x2="64" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181C24" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+  </defs>
+
+  <!-- Lattice Vault Emblem (128x128) -->
+  <g>
+    <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#qx-wm-bg)" stroke="#232833" stroke-width="2" />
+    <polygon
+      points="64,18 104,41 104,87 64,110 24,87 24,41"
+      fill="#0E1014"
+      stroke="url(#qx-wm-volt)"
+      stroke-width="3.2"
+      stroke-linejoin="round"
+    />
+    <polygon points="64,23 99,43 64,64 29,43" fill="url(#qx-wm-facet-top)" />
+    <polygon points="29,43 64,64 64,105 29,85" fill="url(#qx-wm-facet-left)" />
+    <polygon points="99,43 99,85 64,105 64,64" fill="#0B0D11" />
+    <polygon
+      points="64,33 91,48.5 91,79.5 64,95 37,79.5 37,48.5"
+      fill="#080A0D"
+      stroke="#C8FF3D"
+      stroke-opacity="0.45"
+      stroke-width="1.6"
+      stroke-linejoin="round"
+    />
+    <g stroke="#C8FF3D" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round">
+      <line x1="48" y1="55" x2="64" y2="46" />
+      <line x1="64" y1="46" x2="80" y2="55" />
+      <line x1="48" y1="73" x2="64" y2="64" />
+      <line x1="64" y1="64" x2="80" y2="73" />
+      <line x1="48" y1="55" x2="64" y2="64" />
+      <line x1="64" y1="64" x2="80" y2="55" />
+      <line x1="48" y1="73" x2="64" y2="82" />
+      <line x1="64" y1="82" x2="80" y2="73" />
+      <line x1="48" y1="55" x2="48" y2="73" />
+      <line x1="64" y1="46" x2="64" y2="82" />
+      <line x1="80" y1="55" x2="80" y2="73" />
+    </g>
+    <circle cx="64" cy="46" r="2.8" fill="#F4F5F0" />
+    <circle cx="80" cy="55" r="2.8" fill="url(#qx-wm-volt)" />
+    <circle cx="80" cy="73" r="2.8" fill="#F4F5F0" />
+    <circle cx="64" cy="82" r="2.8" fill="url(#qx-wm-volt)" />
+    <circle cx="48" cy="73" r="2.8" fill="url(#qx-wm-volt)" />
+    <circle cx="48" cy="55" r="2.8" fill="#F4F5F0" />
+    <circle cx="64" cy="64" r="5.5" fill="#07080A" stroke="url(#qx-wm-volt)" stroke-width="2" />
+    <circle cx="64" cy="64" r="2.4" fill="url(#qx-wm-volt)" />
+  </g>
+
+  <!-- Bold Lowercase Geometric Wordmark: quonx -->
+  <g fill="#F4F5F0">
+    <!-- q -->
+    <path d="M186 42C165.5 42 150 56.8 150 76C150 95.2 165.5 110 185.2 110C194.4 110 202.2 106.4 207.4 100.6V122H221.8V44H207.8V51.4C202.6 45.4 194.8 42 186 42ZM186.4 97.4C173.6 97.4 164.8 88.2 164.8 76C164.8 63.8 173.6 54.6 186.4 54.6C199 54.6 207.8 63.8 207.8 76C207.8 88.2 199 97.4 186.4 97.4Z" />
+    <!-- u -->
+    <path d="M236 44V82.5C236 99.6 246.6 110 263.4 110C272.6 110 280.2 106 285.2 99.4V108H299.2V44H284.8V79.8C284.8 90.8 277.6 97.4 267.2 97.4C256.8 97.4 250.4 91 250.4 79.4V44H236Z" />
+    <!-- o -->
+    <path d="M348 42C327.4 42 312 56.6 312 76C312 95.4 327.4 110 348 110C368.6 110 384 95.4 384 76C384 56.6 368.6 42 348 42ZM348 97.4C335.4 97.4 326.8 88.4 326.8 76C326.8 63.6 335.4 54.6 348 54.6C360.6 54.6 369.2 63.6 369.2 76C369.2 88.4 360.6 97.4 348 97.4Z" />
+    <!-- n -->
+    <path d="M397 44V108H411.4V72.6C411.4 61.6 418.4 54.6 428.8 54.6C438.8 54.6 445.2 61 445.2 72.2V108H459.6V69.2C459.6 52.4 449.2 42 432.6 42C423.6 42 416.2 45.8 411 52.2V44H397Z" />
+  </g>
+  <!-- x in Phosphor Lime Signature Accent -->
+  <path d="M472 44L493.2 75.4L470.4 108H486.6L501.5 85.8L516.4 108H532.6L509.8 75.4L531 44H515L501.5 64.6L488 44H472Z" fill="url(#qx-wm-x)" />
+</svg>

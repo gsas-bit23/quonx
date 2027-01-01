@@ -119,7 +119,7 @@ function constantTimeEquals(a: string, b: string): boolean {
   function evaluateWithGuardian(method: string, params: unknown[]): Promise<BridgeEvaluateResponse> {
     return new Promise((resolve, reject) => {
       if (!sessionNonce) {
-        reject(new Error("QuantumShield security channel not ready; blocking unverified wallet call."));
+        reject(new Error("Quonx security channel not ready; blocking unverified wallet call."));
         return;
       }
       const requestId = randomHex(16);
@@ -147,7 +147,7 @@ function constantTimeEquals(a: string, b: string): boolean {
   }
 
   function createRejectionError(reason: string): Error & { code: number } {
-    const err = new Error(`QuantumShield Blocked: ${reason}`) as Error & { code: number };
+    const err = new Error(`Quonx Blocked: ${reason}`) as Error & { code: number };
     err.code = 4001; // EIP-1193 User Rejected Request
     return err;
   }
@@ -173,7 +173,7 @@ function constantTimeEquals(a: string, b: string): boolean {
           const decision = await evaluateWithGuardian(method, normalizeParams(args.params));
           if (!decision.approved) {
             throw createRejectionError(
-              decision.reason ?? decision.assessment?.headline ?? "Transaction rejected by QuantumShield Guardian."
+              decision.reason ?? decision.assessment?.headline ?? "Transaction rejected by Quonx Guardian."
             );
           }
         }
@@ -207,7 +207,7 @@ function constantTimeEquals(a: string, b: string): boolean {
             if (!decision.approved) {
               callback(
                 createRejectionError(
-                  decision.reason ?? decision.assessment?.headline ?? "Blocked by QuantumShield"
+                  decision.reason ?? decision.assessment?.headline ?? "Blocked by Quonx"
                 )
               );
               return;
@@ -244,7 +244,7 @@ function constantTimeEquals(a: string, b: string): boolean {
           evaluateWithGuardian(method, normalizeParams(methodOrPayload.params))
             .then((decision) => {
               if (!decision.approved) {
-                cb(createRejectionError(decision.reason ?? "Blocked by QuantumShield"));
+                cb(createRejectionError(decision.reason ?? "Blocked by Quonx"));
                 return;
               }
               originalSend(methodOrPayload, paramsOrCallback);
@@ -267,7 +267,7 @@ function constantTimeEquals(a: string, b: string): boolean {
 
         return evaluateWithGuardian(method, params).then((decision) => {
           if (!decision.approved) {
-            throw createRejectionError(decision.reason ?? "Blocked by QuantumShield");
+            throw createRejectionError(decision.reason ?? "Blocked by Quonx");
           }
           return originalSend(methodOrPayload, paramsOrCallback);
         });

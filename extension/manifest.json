@@ -1,15 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "QuantumShield — X Layer Post-Quantum Guardian",
+  "name": "Quonx — X Layer Post-Quantum Guardian",
   "version": "1.0.0",
-  "description": "Real-time phishing, drainer, and blind-signing firewall backed by FIPS-204 ML-DSA-65 post-quantum guardian protection on X Layer.",
+  "description": "Plain-English phishing, drainer, and blind-signing firewall backed by FIPS-204 ML-DSA-65 post-quantum guardian protection on X Layer.",
   "permissions": ["storage", "activeTab"],
   "host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"],
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self';"
   },
   "action": {
-    "default_title": "QuantumShield Guardian",
+    "default_title": "Quonx Guardian",
     "default_popup": "popup.html"
   },
   "background": {

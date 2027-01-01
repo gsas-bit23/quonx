@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1500, initial-scale=1.0" />
+    <title>Quonx X Banner (1500x500)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1500px;
+        height: 500px;
+        overflow: hidden;
+        background: #07080a;
+        color: #f4f5f0;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .banner {
+        position: relative;
+        width: 1500px;
+        height: 500px;
+        background:
+          radial-gradient(circle at 76% 50%, rgba(200, 255, 61, 0.14), transparent 44%),
+          radial-gradient(circle at 22% 20%, rgba(200, 255, 61, 0.05), transparent 36%),
+          #07080a;
+        padding: 56px 84px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .frame-rule {
+        position: absolute;
+        inset: 24px;
+        border: 1px solid rgba(244, 245, 240, 0.08);
+        border-radius: 22px;
+        pointer-events: none;
+      }
+      .left {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        max-width: 780px;
+      }
+      .logo-lockup {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .wordmark {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 92px;
+        font-weight: 700;
+        letter-spacing: -0.045em;
+        line-height: 0.95;
+        color: #f4f5f0;
+      }
+      .wordmark .x {
+        color: #c8ff3d;
+      }
+      .subtitle {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 32px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: #f4f5f0;
+      }
+      .subtitle span {
+        color: #8a919e;
+      }
+      .spec-pills {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 4px;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 16px;
+        border-radius: 10px;
+        background: #0e1014;
+        border: 1px solid rgba(244, 245, 240, 0.09);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 600;
+        color: #f4f5f0;
+      }
+      .pill.volt {
+        border-color: rgba(200, 255, 61, 0.28);
+        color: #c8ff3d;
+      }
+      .right {
+        position: relative;
+        z-index: 2;
+        width: 480px;
+        height: 400px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <div class="frame-rule"></div>
+
+      <div class="left">
+        <div class="logo-lockup">
+          <svg width="96" height="96" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="xb-bg" x1="36" y1="24" x2="476" y2="488" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#141821" />
+                <stop offset="100%" stop-color="#07080A" />
+              </linearGradient>
+              <linearGradient id="xb-volt" x1="96" y1="64" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C8FF3D" />
+                <stop offset="100%" stop-color="#7CE81E" />
+              </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="472" height="472" rx="112" fill="url(#xb-bg)" stroke="#232833" stroke-width="6" />
+            <polygon points="256,64 422,160 422,352 256,448 90,352 90,160" fill="#0E1014" stroke="url(#xb-volt)" stroke-width="14" stroke-linejoin="round" />
+            <polygon points="256,122 372,189 372,323 256,390 140,323 140,189" fill="#07080A" stroke="#C8FF3D" stroke-opacity="0.45" stroke-width="6" />
+            <g stroke="#C8FF3D" stroke-opacity="0.55" stroke-width="4.5" stroke-linecap="round">
+              <line x1="196" y1="221" x2="256" y2="186" />
+              <line x1="256" y1="186" x2="316" y2="221" />
+              <line x1="196" y1="291" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="316" y2="291" />
+              <line x1="196" y1="221" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="316" y2="221" />
+              <line x1="196" y1="291" x2="256" y2="326" />
+              <line x1="256" y1="326" x2="316" y2="291" />
+              <line x1="196" y1="221" x2="196" y2="291" />
+              <line x1="256" y1="186" x2="256" y2="326" />
+              <line x1="316" y1="221" x2="316" y2="291" />
+            </g>
+            <circle cx="256" cy="186" r="12" fill="#F4F5F0" />
+            <circle cx="316" cy="221" r="12" fill="#C8FF3D" />
+            <circle cx="316" cy="291" r="12" fill="#F4F5F0" />
+            <circle cx="256" cy="326" r="12" fill="#C8FF3D" />
+            <circle cx="196" cy="291" r="12" fill="#C8FF3D" />
+            <circle cx="196" cy="221" r="12" fill="#F4F5F0" />
+            <circle cx="256" cy="256" r="22" fill="#07080A" stroke="url(#xb-volt)" stroke-width="7" />
+            <circle cx="256" cy="256" r="10" fill="url(#xb-volt)" />
+          </svg>
+          <div class="wordmark">quon<span class="x">x</span></div>
+        </div>
+
+        <div class="subtitle">
+          Post-Quantum Wallet Guard <span>for X Layer</span>
+        </div>
+
+        <div class="spec-pills">
+          <div class="pill volt">FIPS-204 ML-DSA-65</div>
+          <div class="pill">CHAIN 196 • 0x786c...0100</div>
+          <div class="pill">1,952 B PK • ~9,006 GAS</div>
+        </div>
+      </div>
+
+      <!-- Lattice Node Constellation -->
+      <div class="right">
+        <svg width="460" height="380" viewBox="0 0 460 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="xb-const-volt" x1="80" y1="40" x2="380" y2="340" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#C8FF3D" />
+              <stop offset="100%" stop-color="#7CE81E" />
+            </linearGradient>
+          </defs>
+          <!-- Tilted Orbital Rings -->
+          <ellipse cx="230" cy="190" rx="188" ry="86" transform="rotate(-18 230 190)" stroke="#F4F5F0" stroke-opacity="0.16" stroke-width="1.5" />
+          <ellipse cx="230" cy="190" rx="176" ry="78" transform="rotate(24 230 190)" stroke="url(#xb-const-volt)" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="14 8" />
+          <!-- 3D Lattice Struts -->
+          <g stroke="#C8FF3D" stroke-opacity="0.34" stroke-width="1.5">
+            <line x1="130" y1="130" x2="230" y2="74" />
+            <line x1="230" y1="74" x2="330" y2="130" />
+            <line x1="130" y1="130" x2="130" y2="250" />
+            <line x1="330" y1="130" x2="330" y2="250" />
+            <line x1="130" y1="250" x2="230" y2="306" />
+            <line x1="230" y1="306" x2="330" y2="250" />
+            <line x1="130" y1="130" x2="230" y2="190" />
+            <line x1="330" y1="130" x2="230" y2="190" />
+            <line x1="130" y1="250" x2="230" y2="190" />
+            <line x1="330" y1="250" x2="230" y2="190" />
+            <line x1="230" y1="74" x2="230" y2="306" />
+            <line x1="180" y1="102" x2="280" y2="278" />
+            <line x1="280" y1="102" x2="180" y2="278" />
+            <line x1="130" y1="190" x2="330" y2="190" />
+          </g>
+          <!-- Lattice Constellation Vertices -->
+          <circle cx="230" cy="74" r="6" fill="#F4F5F0" />
+          <circle cx="130" cy="130" r="6" fill="#C8FF3D" />
+          <circle cx="330" cy="130" r="6" fill="#F4F5F0" />
+          <circle cx="130" cy="250" r="6" fill="#F4F5F0" />
+          <circle cx="330" cy="250" r="6" fill="#C8FF3D" />
+          <circle cx="230" cy="306" r="6" fill="#C8FF3D" />
+          <circle cx="180" cy="102" r="4" fill="#8A919E" />
+          <circle cx="280" cy="102" r="4" fill="#C8FF3D" />
+          <circle cx="180" cy="278" r="4" fill="#C8FF3D" />
+          <circle cx="280" cy="278" r="4" fill="#8A919E" />
+          <circle cx="130" cy="190" r="4.5" fill="#C8FF3D" />
+          <circle cx="330" cy="190" r="4.5" fill="#C8FF3D" />
+          <circle cx="180" cy="160" r="4" fill="#F4F5F0" />
+          <circle cx="280" cy="160" r="4" fill="#F4F5F0" />
+          <circle cx="180" cy="220" r="4" fill="#F4F5F0" />
+          <circle cx="280" cy="220" r="4" fill="#F4F5F0" />
+          <!-- Core Octahedral Vault -->
+          <polygon points="230,152 264,190 230,228 196,190" fill="#0E1014" stroke="url(#xb-const-volt)" stroke-width="3" />
+          <circle cx="230" cy="190" r="10" fill="url(#xb-const-volt)" />
+        </svg>
+      </div>
+    </div>
+  </body>
+</html>

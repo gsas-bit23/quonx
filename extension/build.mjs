@@ -52,4 +52,4 @@ await Promise.all([
   copyFile(path.join(__dirname, "popup.html"), path.join(distDir, "popup.html")),
 ]);
 
-console.log("QuantumShield MV3 extension built cleanly into extension/dist/");
+console.log("Quonx MV3 extension built cleanly into extension/dist/");

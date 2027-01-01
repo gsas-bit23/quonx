@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200, initial-scale=1.0" />
+    <title>Quonx OG Card (1200x630)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #07080a;
+        color: #f4f5f0;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .frame {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        background:
+          radial-gradient(circle at 80% 42%, rgba(200, 255, 61, 0.14), transparent 46%),
+          radial-gradient(circle at 18% 84%, rgba(200, 255, 61, 0.06), transparent 40%),
+          #07080a;
+        padding: 58px 66px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .micro-dots {
+        position: absolute;
+        inset: 28px;
+        border: 1px solid rgba(244, 245, 240, 0.08);
+        border-radius: 26px;
+        pointer-events: none;
+      }
+      .corner-dot {
+        position: absolute;
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(200, 255, 61, 0.55);
+      }
+      .tl { top: 44px; left: 44px; }
+      .tr { top: 44px; right: 44px; }
+      .bl { bottom: 44px; left: 44px; }
+      .br { bottom: 44px; right: 44px; }
+
+      .top-bar {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .wordmark {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+        color: #f4f5f0;
+        line-height: 1;
+      }
+      .wordmark .x {
+        color: #c8ff3d;
+      }
+      .verified-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: #0e1014;
+        border: 1px solid rgba(200, 255, 61, 0.28);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px;
+        font-weight: 600;
+        color: #c8ff3d;
+        letter-spacing: 0.02em;
+      }
+      .dot-live {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #c8ff3d;
+        box-shadow: 0 0 12px #c8ff3d;
+      }
+
+      .main-grid {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 44px;
+      }
+      .copy {
+        max-width: 680px;
+      }
+      h1 {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 62px;
+        font-weight: 700;
+        line-height: 1.04;
+        letter-spacing: -0.04em;
+        color: #f4f5f0;
+      }
+      h1 .volt {
+        color: #c8ff3d;
+      }
+      .sub {
+        margin-top: 20px;
+        font-size: 21px;
+        line-height: 1.45;
+        color: #8a919e;
+        max-width: 590px;
+      }
+
+      .emblem-stage {
+        position: relative;
+        width: 310px;
+        height: 310px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .orbit-ring {
+        position: absolute;
+        inset: 4px;
+        border-radius: 999px;
+        border: 1px dashed rgba(200, 255, 61, 0.35);
+      }
+      .orbit-ring-2 {
+        position: absolute;
+        inset: 24px;
+        border-radius: 999px;
+        border: 1px solid rgba(244, 245, 240, 0.1);
+      }
+
+      .telemetry-strip {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 22px;
+        border-radius: 16px;
+        background: #0e1014;
+        border: 1px solid rgba(244, 245, 240, 0.08);
+      }
+      .metric {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+      .metric-label {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #8a919e;
+      }
+      .metric-val {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 15px;
+        font-weight: 700;
+        color: #f4f5f0;
+      }
+      .metric-val.volt {
+        color: #c8ff3d;
+      }
+      .sep {
+        width: 1px;
+        height: 30px;
+        background: rgba(244, 245, 240, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="micro-dots"></div>
+      <div class="corner-dot tl"></div>
+      <div class="corner-dot tr"></div>
+      <div class="corner-dot bl"></div>
+      <div class="corner-dot br"></div>
+
+      <div class="top-bar">
+        <div class="brand-row">
+          <svg width="62" height="62" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="og-bg" x1="36" y1="24" x2="476" y2="488" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#141821" />
+                <stop offset="100%" stop-color="#07080A" />
+              </linearGradient>
+              <linearGradient id="og-volt" x1="96" y1="64" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C8FF3D" />
+                <stop offset="100%" stop-color="#7CE81E" />
+              </linearGradient>
+            </defs>
+            <rect x="20" y="20" width="472" height="472" rx="112" fill="url(#og-bg)" stroke="#232833" stroke-width="6" />
+            <polygon points="256,64 422,160 422,352 256,448 90,352 90,160" fill="#0E1014" stroke="url(#og-volt)" stroke-width="14" stroke-linejoin="round" />
+            <polygon points="256,122 372,189 372,323 256,390 140,323 140,189" fill="#07080A" stroke="#C8FF3D" stroke-opacity="0.45" stroke-width="6" />
+            <g stroke="#C8FF3D" stroke-opacity="0.55" stroke-width="4.5" stroke-linecap="round">
+              <line x1="196" y1="221" x2="256" y2="186" />
+              <line x1="256" y1="186" x2="316" y2="221" />
+              <line x1="196" y1="291" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="316" y2="291" />
+              <line x1="196" y1="221" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="316" y2="221" />
+              <line x1="196" y1="291" x2="256" y2="326" />
+              <line x1="256" y1="326" x2="316" y2="291" />
+              <line x1="196" y1="221" x2="196" y2="291" />
+              <line x1="256" y1="186" x2="256" y2="326" />
+              <line x1="316" y1="221" x2="316" y2="291" />
+            </g>
+            <circle cx="256" cy="186" r="12" fill="#F4F5F0" />
+            <circle cx="316" cy="221" r="12" fill="#C8FF3D" />
+            <circle cx="316" cy="291" r="12" fill="#F4F5F0" />
+            <circle cx="256" cy="326" r="12" fill="#C8FF3D" />
+            <circle cx="196" cy="291" r="12" fill="#C8FF3D" />
+            <circle cx="196" cy="221" r="12" fill="#F4F5F0" />
+            <circle cx="256" cy="256" r="22" fill="#07080A" stroke="url(#og-volt)" stroke-width="7" />
+            <circle cx="256" cy="256" r="10" fill="url(#og-volt)" />
+          </svg>
+          <span class="wordmark">quon<span class="x">x</span></span>
+        </div>
+
+        <div class="verified-pill">
+          <span class="dot-live"></span>
+          <span>X LAYER CHAIN 196 • ML-DSA-65 • 1,952 B</span>
+        </div>
+      </div>
+
+      <div class="main-grid">
+        <div class="copy">
+          <h1>
+            See what you sign.<br />
+            Lock risky moves with <span class="volt">post-quantum keys.</span>
+          </h1>
+          <p class="sub">
+            Plain-English wallet firewall &amp; FIPS-204 ML-DSA-65 smart account guardian verified natively on X Layer.
+          </p>
+        </div>
+
+        <div class="emblem-stage">
+          <div class="orbit-ring"></div>
+          <div class="orbit-ring-2"></div>
+          <svg width="248" height="248" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="og-hero-volt" x1="90" y1="64" x2="422" y2="448" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C8FF3D" />
+                <stop offset="100%" stop-color="#7CE81E" />
+              </linearGradient>
+              <linearGradient id="og-hero-top" x1="120" y1="90" x2="380" y2="256" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#222733" />
+                <stop offset="100%" stop-color="#12151C" />
+              </linearGradient>
+              <linearGradient id="og-hero-left" x1="92" y1="168" x2="256" y2="424" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#181C24" />
+                <stop offset="100%" stop-color="#0B0D11" />
+              </linearGradient>
+            </defs>
+            <polygon points="256,54 432,155 432,357 256,458 80,357 80,155" fill="#0E1014" stroke="url(#og-hero-volt)" stroke-width="10" stroke-linejoin="round" />
+            <polygon points="256,74 414,165 256,256 98,165" fill="url(#og-hero-top)" />
+            <polygon points="98,165 256,256 256,438 98,347" fill="url(#og-hero-left)" />
+            <polygon points="414,165 414,347 256,438 256,256" fill="#0A0C10" />
+            <polygon points="256,118 376,187 376,325 256,394 136,325 136,187" fill="#07080A" fill-opacity="0.9" stroke="#C8FF3D" stroke-opacity="0.55" stroke-width="4" />
+            <g stroke="#C8FF3D" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round">
+              <line x1="194" y1="220" x2="256" y2="184" />
+              <line x1="256" y1="184" x2="318" y2="220" />
+              <line x1="194" y1="292" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="318" y2="292" />
+              <line x1="194" y1="220" x2="256" y2="256" />
+              <line x1="256" y1="256" x2="318" y2="220" />
+              <line x1="194" y1="292" x2="256" y2="328" />
+              <line x1="256" y1="328" x2="318" y2="292" />
+              <line x1="194" y1="220" x2="194" y2="292" />
+              <line x1="256" y1="184" x2="256" y2="328" />
+              <line x1="318" y1="220" x2="318" y2="292" />
+            </g>
+            <circle cx="256" cy="184" r="11" fill="#F4F5F0" />
+            <circle cx="318" cy="220" r="10.5" fill="#C8FF3D" />
+            <circle cx="318" cy="292" r="10.5" fill="#F4F5F0" />
+            <circle cx="256" cy="328" r="11" fill="#C8FF3D" />
+            <circle cx="194" cy="292" r="10.5" fill="#C8FF3D" />
+            <circle cx="194" cy="220" r="10.5" fill="#F4F5F0" />
+            <circle cx="256" cy="256" r="22" fill="#07080A" stroke="url(#og-hero-volt)" stroke-width="5.5" />
+            <circle cx="256" cy="256" r="9.5" fill="url(#og-hero-volt)" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="telemetry-strip">
+        <div class="metric">
+          <span class="metric-label">PRECOMPILE</span>
+          <span class="metric-val volt">0x786c...0100</span>
+        </div>
+        <div class="sep"></div>
+        <div class="metric">
+          <span class="metric-label">FIPS-204 KEY / SIG</span>
+          <span class="metric-val">1,952 B / 3,309 B</span>
+        </div>
+        <div class="sep"></div>
+        <div class="metric">
+          <span class="metric-label">ON-CHAIN VERIFY</span>
+          <span class="metric-val">~9,006 gas</span>
+        </div>
+        <div class="sep"></div>
+        <div class="metric">
+          <span class="metric-label">VERIFIED TESTS</span>
+          <span class="metric-val">34 Foundry + 21 Vitest</span>
+        </div>
+        <div class="sep"></div>
+        <div class="metric">
+          <span class="metric-label">LICENSE</span>
+          <span class="metric-val volt">100% Free • MIT</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

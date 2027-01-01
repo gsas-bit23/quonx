@@ -1,6 +1,7 @@
 import type { RiskAssessment } from "@quantumshield/risk-engine";
 
-export const BRIDGE_CHANNEL = "QUANTUMSHIELD_BRIDGE_V1" as const;
+export const BRAND_NAME = "Quonx" as const;
+export const BRIDGE_CHANNEL = "QUONX_BRIDGE_V1" as const;
 
 export const INTERCEPTED_METHODS = new Set<string>([
   "eth_sendTransaction",
